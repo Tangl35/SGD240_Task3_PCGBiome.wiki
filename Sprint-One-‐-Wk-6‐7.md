@@ -28,15 +28,14 @@ I decided to use the most current version of Unreal Engine 5.6 as I still liked 
 I created a new level and used the Env. Light Mixer to add light and atmosphere to my world. This may be adjusted later for lighting purposes only. When I imported the .png file into the landscape tool, I discovered it was a little too sloped. I reduced the z scale to 40 instead of 100, but while this created a better leveled-out world, it may not be ideal for water if this was needed. The use of both artistic license and programming is needed for landscape design and I feel the landscape will need to be adjusted for water systems as I go.
 
 <img width="2043" height="831" alt="Screenshot 2025-08-31 at 3 37 17 pm" src="https://github.com/user-attachments/assets/572eab73-4d9b-4b87-a611-d46bfc47b28b" />
-
 Figure 1. Importing of .png HeightMap file into Unreal.
 
 I decided to use the landscape tools to reduce the intensity of the mountains as this wouldn't help when creating the different biomes.
 
-<img width="3132" height="1662" alt="image" src="https://github.com/user-attachments/assets/4be2c9ac-ea52-4c7a-b53a-251a9856b836" />
+<img width="1566" height="831" alt="Screenshot 2025-08-31 at 3 38 01 pm" src="https://github.com/user-attachments/assets/70b6ddde-df81-488c-bcfd-92f39a42a5f4" />
 Figure 2. Imported landscape.
 
-<img width="3132" height="1662" alt="image" src="https://github.com/user-attachments/assets/9bcf9325-bf54-40b8-ab7b-cbb8f703547f" />
+![Uploading Screenshot 2025-08-31 at 4.18.54 pm.png…]()
 Figure 3. Landscape adjusted using landscape sculpting tools.
 
 ## Week 7
