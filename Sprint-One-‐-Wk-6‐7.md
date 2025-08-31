@@ -27,7 +27,8 @@ I decided to use the most current version of Unreal Engine 5.6 as I still liked 
 
 I created a new level and used the Env. Light Mixer to add light and atmosphere to my world. This may be adjusted later for lighting purposes only. When I imported the .png file into the landscape tool, I discovered it was a little too sloped. I reduced the z scale to 40 instead of 100, but while this created a better leveled-out world, it may not be ideal for water if this was needed. The use of both artistic license and programming is needed for landscape design and I feel the landscape will need to be adjusted for water systems as I go.
 
-<img width="4086" height="1662" alt="image" src="https://github.com/user-attachments/assets/50fa24e2-3b66-4e4f-b870-5fa7829e9523" />
+<img width="2043" height="831" alt="Screenshot 2025-08-31 at 3 37 17 pm" src="https://github.com/user-attachments/assets/572eab73-4d9b-4b87-a611-d46bfc47b28b" />
+
 Figure 1. Importing of .png HeightMap file into Unreal.
 
 I decided to use the landscape tools to reduce the intensity of the mountains as this wouldn't help when creating the different biomes.
