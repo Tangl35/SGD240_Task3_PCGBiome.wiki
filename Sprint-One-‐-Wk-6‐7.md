@@ -17,7 +17,8 @@ There are many ways to creating HeightMaps;
 3. Real-World Data
 4. Image Editing Software - GIMP, Photoshop
 5. 3D Software - Blender, Maya, etc
-\
+
+
 Specialised terrain software like Terragen and World Machine seemed to be more complex than this project needed it to be and I didn't want to waste time trying to learn another system just to create a HeightMap for my Procedural Biome Generator. The same went for image editing software and 3D software as there seemed to be too many ways to generate images and trying to pick the best one seemed to take longer than it should. I still hadn't recovered from being sick, and didn't want to waste more time on this than necessary. Real-World data seemed to be the most practical. 
 \
 Open Topography seemed to be the best place to generate HeightMaps after some research. Once I found a few HeightMaps and downloaded them, I discovered I then needed a different program to convert the files to .png so they could be used in Unreal. I found a crude but effective way of uploading the .tiff file into Canva.com and then creating the .png files needed. After checking the Unreal Engine Landscape Technical Guide and deciding on a 2017 x 2017 size landscape, I uploaded the png file into my project.
