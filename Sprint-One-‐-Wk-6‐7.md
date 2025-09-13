@@ -13,15 +13,15 @@ I had the flu during week 5 and 6. This postponed the start date of the project 
 
 I used Open Topography to generate a few HeightMaps. After checking the Unreal Engine Landscape Technical Guide and deciding on a 2017 x 2017 size landscape, I uploaded the png file into my project. The z axis of the landscape warped the terrain and this needed to be reduced to level out the terrain better. I still needed to adjust the terrain manually to create a landscape that would be useful for the biome system.
 
-<img width="2043" height="831" alt="Screenshot 2025-08-31 at 3 37 17 pm" src="https://github.com/user-attachments/assets/572eab73-4d9b-4b87-a611-d46bfc47b28b" />
+<img width="700" height="500" alt="Screenshot 2025-08-31 at 3 37 17 pm" src="https://github.com/user-attachments/assets/572eab73-4d9b-4b87-a611-d46bfc47b28b" />
 Figure 1. Screenshot of importing of .png HeightMap file into Unreal.
 
 I decided to use the landscape tools to reduce the intensity of the mountains as this wouldn't help when creating the different biomes.
 
-<img width="1566" height="831" alt="Screenshot 2025-08-31 at 3 38 01 pm" src="https://github.com/user-attachments/assets/70b6ddde-df81-488c-bcfd-92f39a42a5f4" />
+<img width="700" height="500" alt="Screenshot 2025-08-31 at 3 38 01 pm" src="https://github.com/user-attachments/assets/70b6ddde-df81-488c-bcfd-92f39a42a5f4" />
 Figure 2. Screenshot of imported landscape.
 
-<img width="1566" height="831" alt="Screenshot 2025-08-31 at 4 18 54 pm" src="https://github.com/user-attachments/assets/79d966e4-059f-425c-8794-987e7f60c024" />
+<img width="700" height="500" alt="Screenshot 2025-08-31 at 4 18 54 pm" src="https://github.com/user-attachments/assets/79d966e4-059f-425c-8794-987e7f60c024" />
 Figure 3. Screenshot of landscape adjusted using landscape sculpting tools.
 
 ## Week 7
@@ -64,7 +64,7 @@ I could not find much information concerning how to set this up. There are vague
 
 After committing to GitHub the first time, an error keeps popping up when trying to 'Fetch origin'. It is not sending all necessary information and I'm not sure if this will affect pulling the repository for the lecturers for assessment. I emailed Arden regarding this and mentioned auto-syncing location. I may have to look into this later if the lecturer cannot download it properly for final assessment.
 
-<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/2790d71c-6972-4c44-9ba9-71af17d9a535" />
+<img width="700" height="500" alt="image" src="https://github.com/user-attachments/assets/2790d71c-6972-4c44-9ba9-71af17d9a535" />
 Figure 4. GitHub error
 
 ## What worked well
