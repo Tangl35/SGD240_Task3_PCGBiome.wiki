@@ -69,6 +69,7 @@ I could not find much information concerning how to set this up. There are vague
 After committing to GitHub the first time, an error keeps popping up when trying to 'Fetch origin'. It is not sending all necessary information and I'm not sure if this will affect pulling the repository for the lecturers for assessment. I emailed Arden regarding this and mentioned auto-syncing location. I may have to look into this later if the lecturer cannot download it properly for final assessment.
 
 <img width="700" height="500" alt="image" src="https://github.com/user-attachments/assets/2790d71c-6972-4c44-9ba9-71af17d9a535" />
+
 Figure 4. GitHub error
 
 ## What worked well
