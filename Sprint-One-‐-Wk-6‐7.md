@@ -14,14 +14,18 @@ I had the flu during week 5 and 6. This postponed the start date of the project 
 I used Open Topography to generate a few HeightMaps. After checking the Unreal Engine Landscape Technical Guide and deciding on a 2017 x 2017 size landscape, I uploaded the png file into my project. The z axis of the landscape warped the terrain and this needed to be reduced to level out the terrain better. I still needed to adjust the terrain manually to create a landscape that would be useful for the biome system.
 
 <img width="700" height="500" alt="Screenshot 2025-08-31 at 3 37 17 pm" src="https://github.com/user-attachments/assets/572eab73-4d9b-4b87-a611-d46bfc47b28b" />
+
 Figure 1. Screenshot of importing of .png HeightMap file into Unreal.
 
 I decided to use the landscape tools to reduce the intensity of the mountains as this wouldn't help when creating the different biomes.
 
 <img width="700" height="500" alt="Screenshot 2025-08-31 at 3 38 01 pm" src="https://github.com/user-attachments/assets/70b6ddde-df81-488c-bcfd-92f39a42a5f4" />
+
 Figure 2. Screenshot of imported landscape.
-\
+
+
 <img width="700" height="500" alt="Screenshot 2025-08-31 at 4 18 54 pm" src="https://github.com/user-attachments/assets/79d966e4-059f-425c-8794-987e7f60c024" />
+
 Figure 3. Screenshot of landscape adjusted using landscape sculpting tools.
 
 ## Week 7
