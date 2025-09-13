@@ -9,23 +9,9 @@
 
 ## Week 6
 
-I came down with the flu during the end of week 5 and beginning of week 6. This postponed the start date of the project until the end of week 6. I still had not looked into creating a HeightMap using simplex or fractal noise and when I started researching this, it seemed to be more complicated than needed. There is a way to create a simplex noise material in Unreal Engine, but you need to convert this to a texture before you can use it in the Landscape Tool. I couldn't seem to find out how to do this and started looking at other ways of generating a HeightMap without manually creating one as this would take longer and I was already behind in my schedule.
+I had the flu during week 5 and 6. This postponed the start date of the project until the end of week 6. Due to delays, I decided to use real world data as a HeightMap.
 
-There are many ways to creating HeightMaps;
-1. Specialised terrain software
-2. Sculpting Tools in Unreal
-3. Real-World Data
-4. Image Editing Software - GIMP, Photoshop
-5. 3D Software - Blender, Maya, etc
-
-
-Specialised terrain software like Terragen and World Machine seemed to be more complex than this project needed it to be and I didn't want to waste time trying to learn another system just to create a HeightMap for my Procedural Biome Generator. The same went for image editing software and 3D software as there seemed to be too many ways to generate images and trying to pick the best one seemed to take longer than it should. I still hadn't recovered from being sick, and didn't want to waste more time on this than necessary. Real-World data seemed to be the most practical. 
-
-Open Topography seemed to be the best place to generate HeightMaps after some research. Once I found a few HeightMaps and downloaded them, I discovered I then needed a different program to convert the files to .png so they could be used in Unreal. I found a crude but effective way of uploading the .tiff file into Canva.com and then creating the .png files needed. After checking the Unreal Engine Landscape Technical Guide and deciding on a 2017 x 2017 size landscape, I uploaded the png file into my project.
-
-I decided to use the most current version of Unreal Engine 5.6 as I still liked the idea of using the Nanite system for better detail and created a Third Person game project. This would enable me to compare the scale of a playable character to the landscape and biome system as I went.
-
-I created a new level and used the Env. Light Mixer to add light and atmosphere to my world. This may be adjusted later for lighting purposes only. When I imported the .png file into the landscape tool, I discovered it was way too sloped. I reduced the z scale to 40 instead of 100, but while this created a better leveled-out world, it may not be ideal for water and didn't show enough of a mountain range. The use of both artistic license and programming is needed for landscape design and I feel the landscape will need to be adjusted for water systems as I go.
+I used Open Topography to generate a few HeightMaps. After checking the Unreal Engine Landscape Technical Guide and deciding on a 2017 x 2017 size landscape, I uploaded the png file into my project. The z axis of the landscape warped the terrain and this needed to be reduced to level out the terrain better. I still needed to adjust the terrain manually to create a landscape that would be useful for the biome system.
 
 <img width="2043" height="831" alt="Screenshot 2025-08-31 at 3 37 17 pm" src="https://github.com/user-attachments/assets/572eab73-4d9b-4b87-a611-d46bfc47b28b" />
 Figure 1. Screenshot of importing of .png HeightMap file into Unreal.
@@ -40,9 +26,7 @@ Figure 3. Screenshot of landscape adjusted using landscape sculpting tools.
 
 ## Week 7
 
-Once I had a manageable landscape terrain, I started working on generating a climate simulation for wind, temperature, moisture and precipitation. I created a Blueprint User Defined Structure called, ClimateData to hold climate variables: Wind, Temperature, Moisture and Precipitation. These float values have a min and max range with a default value. Wind will determine the speed of the wind controller on the landscape. Temperature will affect moisture and precipitation, determining the dryness of each biome. Moisture will determine whether there is enough water molecules in the air for fog based on temperature. Precipitation will be determined by how much moisture is in the air and what temperature it is to generate rain or snow comparatively.
-
-I made a new Blueprint actor, BP_ClimateManager to control and update climate values. I created a CurrentClimate variable and made it into the ClimateData structure type. Using Event Tick, I Set ClimateData and split the structure pin so each climate variable was separated.
+I started working on generating a climate simulation for wind, temperature, moisture and precipitation. I created a Blueprint User Defined Structure called, ClimateData to hold my climate variables. I then made a new Blueprint actor, BP_ClimateManager to control and update climate values. A CurrentClimate variable was created using the ClimateData structure. On Event Tick, I Set ClimateData and split the structure pin so each climate variable was separated.
 
 ### Temperature
 
@@ -70,17 +54,15 @@ During Week 6 I was unable to begin Task 2 and 3 due to illness. This impacted t
 
 ### HeightMap generation
 
-I originally wanted to use a simplex or fractal noise algorithm to generate a base HeightMap for the terrain, however finding a way to create this within Unreal Engine became tedious as there didn't seem to be much information on how to do this OR I was not using the correct phrasing when searching on how this could be done. Google AI assist mentioned it could be done using a noise material, then creating a texture based on this, but did not point me in a direction on how this was achieved. I decided to look at 'real world' HeightMaps as an alternative as this step is only to set up a base terrain for the biome generator.
-
-Finding Real World HeightMaps proved to be more complicated due to working with a Mac as most systems required Windows to use.
+I originally wanted to use a simplex or fractal noise algorithm to generate a base HeightMap for the terrain, however finding a way to create this within Unreal Engine became tedious as there didn't seem to be much information on how to do this OR I was not using the correct search parameters. Google AI assist mentioned it could be done using a noise material, then converting this to a texture, but did not point me to how this was achieved.
 
 ### Climate Manager
 
-I could not find much information concerning how to set this the climate simulation properly. There is a lot of vague explanations online and a few tutorials, but not enough to show how to set it up properly. ChatGPT was a little more helpful in suggesting how this could be done, however I still had to determine how to mathematically create a blueprint function to update the climate information. I am still unsure if this will work or not.
+I could not find much information concerning how to set this up. There are vague explanations and a few tutorials online, but not enough to show how to set it up properly. ChatGPT was a little more helpful in suggesting how this could be done, however I still had to determine how to mathematically create the blueprint function to update the climate information. I am still unsure if this will work or not.
 
 ### GitHub
 
-After committing to GitHub the first time, an error keeps popping up when trying to 'Fetch origin'. It is not sending all necessary information and I'm not sure if this will affect pulling the repository for the lecturers for assessment. I have emailed Arden in regards to this and he questioned whether the folder is in an auto-syncing location. It is, but this has never affected repositories in the past as long as the folders are completely downloaded onto the computer itself. I may have to look into this later if the lecturer cannot download it properly for final assessment.
+After committing to GitHub the first time, an error keeps popping up when trying to 'Fetch origin'. It is not sending all necessary information and I'm not sure if this will affect pulling the repository for the lecturers for assessment. I emailed Arden regarding this and mentioned auto-syncing location. I may have to look into this later if the lecturer cannot download it properly for final assessment.
 
 ## What worked well
 
@@ -103,7 +85,7 @@ Using simplex or fractal noise height maps did not go as planned as I was hoping
 
 ## Sprint Two overview
 
-Completion of Sprint One tasks with optional expansion being low priority. A Biome Generator will need to be established for main terrain biomes (Cliffs (mountain range), forest, grassland). This will apply rules for each biome based on climate data. Lastly, implementation will be last which includes all output data - terrain materials and mesh spawning, foliage assets, dynamic weather systems (rain, snow and fog particle systems, and wind direction). This will involve procedural generation and include asset hierarchy, clustering probabilities and volume sampling, as well as splines and pathfinding elements for freshwater, roads/paths and fences. Collision and density concerns will be high priority for all assets.
+Completion of Sprint One tasks with optional expansion being low priority. A Biome Generator will need to be established for main terrain biomes (Cliffs (mountain range), forest, grassland). This will apply rules for each biome based on climate data. Lastly, implementation of output data - terrain materials and mesh spawning, foliage assets, dynamic weather systems (rain, snow and fog particle systems, and wind direction).
 
 Sprint Two:
 
