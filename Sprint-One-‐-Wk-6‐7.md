@@ -20,7 +20,7 @@ I decided to use the landscape tools to reduce the intensity of the mountains as
 
 <img width="700" height="500" alt="Screenshot 2025-08-31 at 3 38 01 pm" src="https://github.com/user-attachments/assets/70b6ddde-df81-488c-bcfd-92f39a42a5f4" />
 Figure 2. Screenshot of imported landscape.
-
+\
 <img width="700" height="500" alt="Screenshot 2025-08-31 at 4 18 54 pm" src="https://github.com/user-attachments/assets/79d966e4-059f-425c-8794-987e7f60c024" />
 Figure 3. Screenshot of landscape adjusted using landscape sculpting tools.
 
