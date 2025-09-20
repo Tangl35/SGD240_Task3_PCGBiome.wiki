@@ -43,6 +43,8 @@ Figure 9. Screenshot of ClimateSample structure.
 
 Because a lot of the climate functions are maths nodes, I keep having to google each step. I am running out of time and have found trying to watch YouTube tutorial after YouTube tutorial takes too long as they often show a simpler solution than how I want to do it.
 
+Abiotic date was supposed to look at mask information from the landscape, however I decided to instead look at sampling temperature, humidity, fog density, slope factor, elevation, and water proximity to determine biome placement for a more useable friendly system, allowing the Procedural Biome Generator to be utilised on more than one landscape without having to add in new data masks.
+
 ## What worked or did not work
 
 While I have completed the checks for elevation and slope, I don't have enough code to determine if it will work yet or not. The code compiles correctly, but until I use the code to generate the biomes and add materials and assets, I cannot determine how much code I will need to adjust to determine whether it computes or not.
@@ -51,7 +53,8 @@ I am starting to get an understanding of what I am trying to make and finding so
 
 ## Tasks Achieved
 
-1. Completed ComputeSlopeFactor for climate system using abiotic data.
+1. Completed SampleElevationAndNormal Function to get height and elevation factor for abiotic data.
+2. Completed ComputeSlopeFactor for climate system using abiotic data.
 
 
 ## Tasks to be completed
