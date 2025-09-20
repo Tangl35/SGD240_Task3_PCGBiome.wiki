@@ -81,7 +81,7 @@ The climate system is scheduled to be completed in the third sprint during Week 
 - Biome Layer rules and types.
 - Procedural Placement Layer.
 
-### Final Sprint (Week 13 - Submission date 31st October)
+### Final Sprint (Week 13 - Submission date 26th October)
 
 - Experimentation and adjustments to be conducted.
 - Particle effects for rain and snow.
