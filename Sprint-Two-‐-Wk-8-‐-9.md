@@ -22,30 +22,63 @@ Once I did this, I started to look at the GetClimateAtWorldLocation Function. Th
 
 <img width="700" height="500" alt="image" src="https://github.com/user-attachments/assets/ecdd422a-6851-427a-8055-d3b4907569db" />
 
-Figure 7. GetClimateAtWorldLocation function.
+Figure 7. Screenshot of GetClimateAtWorldLocation function.
 
 
 ## Week 9
 
+I adjusted GetLandscapeHeight by renaming the function, SampleElevationAndNormal and tidied up the code. Afterwards, I created a function to calculate the Slope angle - ComputeSlopeFactor by using a three trace-line calculation using x,y,z axis. I added prevention methods using an If, else if statement for when all traces don't return a hit.
+
+<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/42953a23-3725-4cf4-90b8-9c5fbb8b1a13" />
+
+Figure 8. Screenshot of ComputeSlopeFactor function.
+
+I created a new blueprint structure class called, ClimateSample. This structure will be used for biome sampling. It has similar functions to Climate Data, however the information is not reused.
+
+<img width="550" height="500" alt="image" src="https://github.com/user-attachments/assets/de45f592-a514-4dfa-83c1-06c7b552f256" />
+
+Figure 9. Screenshot of ClimateSample structure.
 
 ## Complications and Challenges
 
 Because a lot of the climate functions are maths nodes, I keep having to google each step. I am running out of time and have found trying to watch YouTube tutorial after YouTube tutorial takes too long as they often show a simpler solution than how I want to do it.
 
-## What worked well
+## What worked or did not work
 
+While I have completed the checks for elevation and slope, I don't have enough code to determine if it will work yet or not. The code compiles correctly, but until I use the code to generate the biomes and add materials and assets, I cannot determine how much code I will need to adjust to determine whether it computes or not.
 
-## What did not work well
-
+I am starting to get an understanding of what I am trying to make and finding solutions to blueprint code is slowly getting easier.
 
 ## Tasks Achieved
+
+1. Completed ComputeSlopeFactor for climate system using abiotic data.
 
 
 ## Tasks to be completed
 
+1. WaterProximity function that returns a humidity base float - to help blend biomes close to water splines or lake actors.
+2. Temperature function that is based on an elevation baseline and small noise for blending purposes.
+3. FogDensity function which looks at humidity, elevation and TimeOfDay.
+4. Complete GetClimateAtWorldPosition function for biome creation - uses ClimateSample.
+5. Biome Layer - rules and types of biomes
+6. Procedural Placement Layer - static meshes and spline actors and foliage instances.
 
 ## Future Project overview
 
+The climate system is scheduled to be completed in the third sprint during Week 10 and Break. Once this is done, Sprint Four (Weeks 11 and 12) will look at generating rules for each type of biome - Freshwater(rivers/streams/lakes), Roads/Paths, Cliffs, Forests/Grasslands, and Fog. The second half of Sprint Four will Start adding static meshes, spines and foliage instances and materials. Adjustments to code and any optional extras like particle effects for rain and snow will be created until submission date on 26th October.
 
 ## Final To Do Tasks
 
+### Sprint Three (Week 10 / Break)
+
+- Completion of Climate system.
+
+### Sprint Four (Week 11 / 12)
+
+- Biome Layer rules and types.
+- Procedural Placement Layer.
+
+### Final Sprint (Week 13 - Submission date 31st October)
+
+- Experimentation and adjustments to be conducted.
+- Particle effects for rain and snow.
