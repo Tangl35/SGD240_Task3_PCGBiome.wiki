@@ -70,6 +70,8 @@ I am starting to get an understanding of what I am trying to make and finding so
 
 The climate system is scheduled to be completed in the third sprint during Week 10 and Break. Once this is done, Sprint Four (Weeks 11 and 12) will look at generating rules for each type of biome - Freshwater(rivers/streams/lakes), Roads/Paths, Cliffs, Forests/Grasslands, and Fog. The second half of Sprint Four will Start adding static meshes, spines and foliage instances and materials. Adjustments to code and any optional extras like particle effects for rain and snow will be created until submission date on 26th October.
 
+Asset references will be added to [References](https://github.com/Tangl35/SGD240_Task3_PCGBiome/wiki/References#references) as the project will be using free assets created by third parties.
+
 ## Final To Do Tasks
 
 ### Sprint Three (Week 10 / Break)
