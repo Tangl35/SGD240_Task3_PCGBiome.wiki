@@ -77,13 +77,13 @@ Asset references will be added to [References](https://github.com/Tangl35/SGD240
 ### Sprint Three (Week 10 / Break)
 
 - Completion of Climate system.
+- Biome Layer rules and types.
 
 ### Sprint Four (Week 11 / 12)
 
-- Biome Layer rules and types.
 - Procedural Placement Layer.
+- Particle effects for rain, snow and fog.
 
 ### Final Sprint (Week 13 - Submission date 26th October)
 
 - Experimentation and adjustments to be conducted.
-- Particle effects for rain and snow.
