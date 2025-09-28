@@ -12,7 +12,7 @@ I adjusted the ClimateManager Precipitation code and updated PreciptiationTypes 
 
 Figure 5. Update Climate Function in BP_ClimateManager.
 
-I then looked at setting up Abiotic data from the landscape and implementing this into the ClimateManager. I had to Line Trace the Height (z location) of the landscape first to get the height and slope angle.
+I then looked at setting up Abiotic data from the landscape and implementing this into the ClimateManager. I had to Line Trace the Height (Elevation Z) of the landscape first to get the height and slope.
 
 <img width="700" height="500" alt="image" src="https://github.com/user-attachments/assets/c70e65b7-06f0-4640-8330-3f6497bab46e" />
 
@@ -27,7 +27,7 @@ Figure 7. Screenshot of GetClimateAtWorldLocation function.
 
 ## Week 9
 
-I adjusted GetLandscapeHeight by renaming the function, SampleElevationAndNormal and tidied up the code. Afterwards, I created a function to calculate the Slope angle - ComputeSlopeFactor by using a three trace-line calculation using x,y,z axis. I added prevention methods using an If, else if statement for when all traces don't return a hit.
+I adjusted GetLandscapeHeight by renaming the function, SampleElevationAndNormal and tidied up the code to reflect this. Afterwards, I created a new function to calculate the Slope angle - ComputeSlopeFactor. This uses a three trace-line calculation using X offset, Y offset and a Center line. I added prevention methods using an If, else if statement for when all traces don't return a hit.
 
 <img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/42953a23-3725-4cf4-90b8-9c5fbb8b1a13" />
 
@@ -39,7 +39,7 @@ I created a new blueprint structure class called, ClimateSample. This structure 
 
 Figure 9. Screenshot of ClimateSample structure.
 
-## Complications and Challenges
+## Complications and challenges
 
 Because a lot of the climate functions are maths nodes, I keep having to google each step. I am running out of time and have found trying to watch YouTube tutorial after YouTube tutorial takes too long as they often show a simpler solution than how I want to do it.
 
@@ -57,18 +57,19 @@ I am starting to get an understanding of what I am trying to make and finding so
 2. Completed ComputeSlopeFactor for climate system using abiotic data.
 
 
-## Tasks to be completed
+## Tasks To Be Completed
 
 1. WaterProximity function that returns a humidity base float - to help blend biomes close to water splines or lake actors.
 2. Temperature function that is based on an elevation baseline and small noise for blending purposes.
 3. FogDensity function which looks at humidity, elevation and TimeOfDay.
-4. Complete GetClimateAtWorldPosition function for biome creation - uses ClimateSample.
+4. Complete GetClimateAtWorldPosition function for biome creation - uses SampleElevationAndNormal, ComputeSlopeFactor, WaterProximity, Temperature and FogDensity functions and outputs ClimateSample.
 5. Biome Layer - rules and types of biomes
 6. Procedural Placement Layer - static meshes and spline actors and foliage instances.
+7. Particle Effects for rain and snow. Look at fog and cloud system.
 
-## Future Project overview
+## Future Project Overview
 
-The climate system is scheduled to be completed in the third sprint during Week 10 and Break. Once this is done, Sprint Four (Weeks 11 and 12) will look at generating rules for each type of biome - Freshwater(rivers/streams/lakes), Roads/Paths, Cliffs, Forests/Grasslands, and Fog. The second half of Sprint Four will Start adding static meshes, spines and foliage instances and materials. Adjustments to code and any optional extras like particle effects for rain and snow will be created until submission date on 26th October.
+The climate system is scheduled to be completed in the third sprint during Week 10 and Break. Once this is completed, generating code rules for the different types of biomes needs to be done (Freshwater(rivers/streams/lakes), Roads/Paths, Cliffs, Forests/Grasslands, and Fog). Sprint Four (Weeks 11 and 12) will look at adding static meshes, spines and foliage instances and materials and setting up PCG for each biome. If there is time, particle effects for rain and snow will be created. Adjustments to code and experimentation with other landscapes will be conducted until submission date on 26th October.
 
 Asset references will be added to [References](https://github.com/Tangl35/SGD240_Task3_PCGBiome/wiki/References#references) as the project will be using free assets created by third parties.
 
@@ -86,4 +87,4 @@ Asset references will be added to [References](https://github.com/Tangl35/SGD240
 
 ### Final Sprint (Week 13 - Submission date 26th October)
 
-- Experimentation and adjustments to be conducted.
+- Experimentation and adjustments/debugging.
